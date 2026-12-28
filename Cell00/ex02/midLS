@@ -1,1 +1,1 @@
-echo "ls -mpt" > midLS
+ls -mpt
